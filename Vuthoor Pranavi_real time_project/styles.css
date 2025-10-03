@@ -1,0 +1,257 @@
+body {
+  font-family: 'Segoe UI', sans-serif;
+  margin: 0;
+  padding: 0;
+  background-color: #f4f9f9;
+  color: #333;
+}
+
+header {
+  background-color: #005a2c;
+  color: white;
+  padding: 20px;
+  text-align: center;
+}
+
+.logo-container {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  margin-bottom: 10px;
+  color: red;
+}
+
+.logo {
+  width: 80px;
+  height: auto;
+}
+
+.tagline {
+  font-style: italic;
+  margin-top: 10px;
+}
+
+main {
+  padding: 30px;
+  max-width: 800px;
+  margin: auto;
+}
+
+.welcome h2 {
+  color: #005a2c;
+}
+
+footer {
+  background-color: #003d1f;
+  color: white;
+  text-align: center;
+  padding: 15px;
+  position: relative;
+  bottom: 0;
+  width: 100%;
+}
+
+
+header h1 {
+  margin: 0;
+  font-size: 1.8rem;
+}
+
+nav ul {
+  list-style: none;
+  padding: 0;
+  margin-top: 0.5rem;
+  display: flex;
+  justify-content: center;
+  gap: 1.5rem;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+main {
+  padding: 2rem;
+}
+
+section {
+  margin-bottom: 2rem;
+}
+
+section h2 {
+  color: #005a87;
+  margin-bottom: 0.5rem;
+}
+
+footer {
+  background-color: #6ee185;
+  text-align: center;
+  padding: 1rem;
+  font-size: 0.9rem;
+}
+
+
+
+
+h1 {
+  margin: 0;
+  font-size: 2rem;
+}
+
+.committee-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 2rem;
+  padding: 2rem;
+  justify-items: center;
+}
+
+.member {
+  background-color: rgb(13, 37, 155);
+  border-radius: 8px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+  padding: 1rem;
+  text-align: center;
+  max-width: 300px;
+}
+
+.member img {
+  width: 100%;
+  height: 50%;
+  border-radius: 50%;
+  max-width: 150px;
+  margin-bottom: 1rem;
+}
+
+.member h2 {
+  margin: 0.5rem 0 0.2rem;
+  font-size: 1.2rem;
+  color: #005a87;
+}
+
+.member p {
+  margin: 0;
+  font-weight: 500;
+}
+
+
+/* styles.css */
+body {
+  font-family: 'Segoe UI', sans-serif;
+  margin: 0;
+  padding: 0;
+  background-color: #f4f6f8;
+  color: #d46910;
+}
+
+header {
+  background-color: #a113a1;
+  color: white;
+  padding: 1.5rem;
+  text-align: center;
+}
+
+h1 {
+  margin: 0;
+  font-size: 2rem;
+}
+
+.committee-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 2rem;
+  padding: 2rem;
+  justify-items: center;
+}
+
+.member {
+  background-color: rgb(40, 165, 207);
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  padding: 1rem;
+  text-align: center;
+  max-width: 250px;
+  transition: transform 0.3s ease;
+}
+
+.member img {
+  width: 120px;
+  height: 120px;
+  object-fit: cover;
+  border-radius: 50%;
+  margin-bottom: 1rem;
+}
+
+.member h2 {
+  font-size: 1.1rem;
+  color: #0077b6;
+  margin: 0.5rem 0;
+}
+
+.member p {
+  font-weight: 500;
+  margin: 0;
+}
+
+
+main {
+  padding: 2rem;
+}
+
+section {
+  margin-bottom: 2rem;
+  background-color: white;
+  padding: 1.5rem;
+  border-radius: 8px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+h2 {
+  color: #005a87;
+  margin-bottom: 1rem;
+}
+
+ul {
+  padding-left: 1.2rem;
+}
+
+.membership-types {
+  display: flex;
+  gap: 2rem;
+  margin-bottom: 1rem;
+}
+
+.membership-types div {
+  flex: 1;
+  background-color: #e8f4fc;
+  padding: 1rem;
+  border-radius: 6px;
+}
+
+.benefits li {
+  margin-bottom: 0.5rem;
+}
+
+button {
+  background-color: #d10d0d;
+  color: white;
+  border: none;
+  padding: 0.8rem 1.5rem;
+  font-size: 1rem;
+  border-radius: 6px;
+  cursor: pointer;
+  margin-top: 1rem;
+}
+
+button:hover {
+  background-color: #005a87;
+}
+
+footer {
+  background-color:#8210df;
+  text-align: center;
+  padding: 1rem;
+  font-size: 0.9rem;
+}
